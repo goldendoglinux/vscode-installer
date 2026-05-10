@@ -1,0 +1,16 @@
+Source: vscode-installer-helper
+Section: admin
+Priority: optional
+Maintainer: Alexia Michelle <alexia@goldendoglinux.org>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/microsoft/vscode
+
+Package: vscode-installer-helper
+Architecture: all
+Depends: ${misc:Depends}, bash, ca-certificates, curl, gnupg, apt
+Description: Helper utility to install Microsoft Visual Studio Code on Debian
+ This package installs the command "vscode-installer".
+ Running it with root privileges configures Microsoft's apt repository,
+ imports the signing key, refreshes package metadata and installs VS Code.
